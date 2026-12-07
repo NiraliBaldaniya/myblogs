@@ -103,4 +103,4 @@ Hello World
 
 ## Java Program Execution Flow
 
-![JavaFlow](/assets/images/java-flow.png)
+![Javaflow]({{ '/assets/images/java-flow.png' | relative_url }})
