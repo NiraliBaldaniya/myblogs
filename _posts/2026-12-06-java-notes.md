@@ -103,4 +103,6 @@ Hello World
 
 ## Java Program Execution Flow
 
-![Javaflow]({{ '/assets/images/java-flow.png' | relative_url }})
+## Java Program Execution Flow
+
+![Javaflow](https://github.com/user-attachments/assets/b312dd66-8412-4408-889c-3219934c2395)
