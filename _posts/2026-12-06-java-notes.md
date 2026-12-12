@@ -26,7 +26,7 @@ A program written on one computer can run on any other computer that has Java in
 
 ---
 
-## Where is Java used?
+##  Where is Java used?
 
 - Mobile apps (Android)
 - Web applications and online banking (server side)
@@ -35,7 +35,7 @@ A program written on one computer can run on any other computer that has Java in
 - Games, smart cards and small electronic devices
 
 
-##  First Java Program – Hello World
+## 🌼 First Java Program – Hello World
 
 ### Code
 
@@ -54,7 +54,7 @@ Hello World
 ```
 
 
-## Explanation of Java Program
+##  Explanation of Java Program
 
 - **`class`** → The `class` keyword is used to declare a class in Java.
 
@@ -74,7 +74,7 @@ Hello World
   - `println()` is a method of the `PrintStream` class.
 
 
-## JDK, JRE & JVM
+##  JDK, JRE & JVM
 
 - **JDK (Java Development Kit):** Used to develop Java applications. It provides development tools and runtime components.
 
@@ -84,7 +84,7 @@ Hello World
 
 
 
-## Important Words
+##  Important Words
 
 ### 1. Source Code
 - Source code is the program written by a programmer.
@@ -101,8 +101,452 @@ Hello World
 ---
 
 
-## Java Program Execution Flow
-
-## Java Program Execution Flow
+## ⛄ Java Program Execution Flow
 
 ![Javaflow](https://github.com/user-attachments/assets/b312dd66-8412-4408-889c-3219934c2395)
+
+##  Data Types in Java
+
+A variable is like a **container** that stores data. But every container has a different purpose. Java uses Data Types to decide what kind of value a variable can store.
+
+###  Two Worlds of Data Types
+
+| Primitive | Non-Primitive |
+|---|---|
+| Basic data types | Reference data types |
+| Stores simple values | Refers to objects |
+| `int`, `char`, `boolean` etc. | Classes, Arrays, Interfaces |
+
+### 01. Primitive Data Types
+
+Java has 8 primitive data types.
+
+| Type | Size | Example |
+|---|---:|---|
+| `byte` | 8 bits | `byte age = 20;` |
+| `short` | 16 bits | `short num = 500;` |
+| `int` | 32 bits | `int marks = 90;` |
+| `long` | 64 bits | `long population = 8000000L;` |
+| `float` | 32 bits | `float price = 10.5f;` |
+| `double` | 64 bits | `double pi = 3.14159;` |
+| `char` | 16 bits | `char grade = 'A';` |
+| `boolean` | JVM-dependent storage | `boolean isJava = true;` |
+
+### 02. Non-Primitive Data Types
+
+These are reference types used to work with objects and collections of data.
+
+- **Class:** A blueprint for creating objects.
+- **Array:** Stores multiple values of the same declared type.
+- **Interface:** Defines a contract that classes can implement.
+
+---
+
+## 🎨 Unicode System in Java
+
+**Have you ever wondered writing the same message in English, Hindi, Gujarati, Chinese and Russian.** How can a computer understand characters from all these languages?
+
+The answer is **Unicode**.
+
+Unicode is a universal character encoding standard designed to represent characters from writing systems around the world.
+
+---
+
+### Unicode - Problem & Solution
+![controlflow](https://github.com/user-attachments/assets/274dc0b6-7360-4958-9f2d-3445c7c982c9)
+
+| Property | Value |
+|---|---|
+| Data type | `char` |
+| Size | 16 bits |
+| Lowest value | `'\u0000'` |
+| Highest value | `'\uFFFF'` |
+
+
+---
+
+###  Java Example
+
+```java
+public class Main {
+    public static void main(String[] args) {
+        char letter = 'A';
+        char symbol = '\u0041';
+
+        System.out.println(letter);
+        System.out.println(symbol);
+    }
+}
+```
+
+**Output:**
+
+```text
+A
+A
+```
+
+Both represent the same character!
+
+---
+
+## Java Operators
+Operator in Java is a symbol that is used to perform operations
+
+| Arithmetic Operators | Relational Operators |  Logical Operators |  Assignment Operators |  Increment and Decrement Operators |  Bitwise Operators | Ternary Operator |
+|---|---|---|---|---|---|---|
+| `+` | `==` | `&&` | `=` | `++` | `&` |  `?:` |
+| `-` | `!=` | `\|\|` | `+=` | `--` | `\|`  | |
+| `*` | `>` | `!` | `-=` | Pre-increment (`++a`) | `^` | |
+| `/` | `<` | | `*=` | Post-increment (`a++`) | `~` | | |
+| `%` | `>=` | | `/=` | | | | |
+| | `<=` | | `%=` | | | | |
+
+
+##  Java Variables
+
+A **variable** is a named memory location that stores a value. Its value can change while the program runs.
+
+> 🍁 **Important:** Java keywords cannot be used as variable names, such as `class`, `public`, `int`, `char`, `static`, etc.
+
+
+###  Syntax
+
+```java
+datatype variableName = value;
+```
+
+###  Examples
+
+```java
+int age = 20;          // Declare and initialize
+double price;          // Only declaration
+price = 99.50;         // Assign value later
+
+int a = 1, b = 2, c = 3; // Multiple variables in one line
+```
+
+## Types of Variables
+
+### 1.  Local Variable
+- Declared inside a method, constructor or block.
+- Can be accessed only within its scope.
+- Must be initialized before use.
+- Does not get a default value.
+
+### 2.  Instance Variable
+- Declared inside a class but outside methods, constructors and blocks.
+- Each object gets its own copy.
+- Gets a default value such as `0`, `null` or `false`.
+
+### 3.  Static (Class) Variable
+- Declared inside a class using the `static` keyword.
+- Only one shared copy exists for the class.
+- All objects share the same static variable.
+
+### ⛄ Example
+
+```java
+class Student {
+
+    String name; // Instance variable
+
+    static String college = "ABC College"; // Static variable
+
+    void show() {
+        int marks = 80; // Local variable
+
+        System.out.println(name + " " + college + " " + marks);
+    }
+}
+```
+
+###  Difference Between Variables
+
+| Point | Local Variable | Instance Variable | Static Variable |
+|---|---|---|---|
+| Declaration | Inside method or block | Inside class, outside methods | Inside class with `static` |
+| Default Value | No | Yes | Yes |
+| Copy | Each declaration | Each object | One shared copy |
+
+
+---
+
+### 🌼 Constant (final Variable)
+
+A constant is a variable whose value cannot be changed once initialized.
+
+**Example:**
+
+```java
+final double PI = 3.14159;  // Here, the value of `PI` cannot be changed later.
+```
+
+---
+
+##  Java Control Flow Statements
+
+Control flow statements control the order in which statements are executed in a Java program.
+
+![controlflow](https://github.com/user-attachments/assets/82cc5b23-23b4-4976-a430-cbb3b3ecbcb2)
+
+
+##  1. Decision-Making Statements
+
+Decision-making statements are used to make decisions based on conditions. They decide which block of code should be executed.
+
+### 1. If Statement
+
+The `if` statement evaluates a condition. If the condition is `true`, the code inside the `if` block is executed.
+
+**Syntax:**
+
+```java
+if (condition) {
+    // statements
+}
+```
+
+**Example:**
+
+```java
+int age = 20;
+
+if (age >= 18) {
+    System.out.println("Eligible");
+}
+```
+
+### 2. If-Else Statement
+
+The `if-else` statement executes one block if the condition is true and another block if the condition is false.
+
+
+**Example:**
+
+```java
+int age = 16;
+
+if (age >= 18) {
+    System.out.println("Adult");
+} else {
+    System.out.println("Minor");
+}
+```
+
+### 3. If-Else-If Ladder
+
+The `if-else-if` ladder is used to check multiple conditions. The block of the first true condition is executed.
+
+**Example:**
+
+```java
+int marks = 85;
+
+if (marks >= 90) {
+    System.out.println("Grade A");
+} else if (marks >= 75) {
+    System.out.println("Grade B");
+} else if (marks >= 50) {
+    System.out.println("Grade C");
+} else {
+    System.out.println("Fail");
+}
+```
+
+### 4. Nested If Statement
+
+A nested `if` statement means placing one `if` statement inside another `if` or `else` block.
+
+**Example:**
+
+```java
+int age = 20;
+boolean hasID = true;
+
+if (age >= 18) {
+    if (hasID) {
+        System.out.println("Allowed");
+    }
+}
+```
+
+### 5. Switch Statement
+
+The `switch` statement is used to select one block of code from multiple options based on the value of an expression.
+
+**Example:**
+
+```java
+int day = 2;
+
+switch (day) {
+    case 1:
+        System.out.println("Monday");
+        break;
+
+    case 2:
+        System.out.println("Tuesday");
+        break;
+
+    case 3:
+        System.out.println("Wednesday");
+        break;
+
+    default:
+        System.out.println("Invalid day");
+}
+```
+
+---
+
+##  2. Loop Statements
+
+Loop statements are used to execute a block of code repeatedly while a condition is satisfied.
+
+
+### 1. For Loop
+
+The `for` loop is used when we know how many times we want to execute a block of code.
+
+It contains initialization, condition and increment/decrement in one line.
+
+**Syntax:**
+
+```java
+for (initialization; condition; update) {
+    // statements
+}
+```
+
+**Example:**
+
+```java
+for (int i = 1; i <= 5; i++) {
+    System.out.println(i);
+}
+```
+
+### 2. For-Each Loop
+
+Java provides an enhanced `for` loop, also called the for-each loop, to traverse arrays and collections.
+
+We do not need to manually update the loop variable.
+
+**Syntax:**
+
+```java
+for (data_type var : array_name) {
+    // statements
+}
+```
+
+**Example:**
+
+```java
+int[] marks = {20 , 40 , 10 };
+
+for (int num : marks) {
+    System.out.println(num);
+}
+```
+
+### 3. While Loop
+
+The `while` loop executes a block of code repeatedly as long as the condition is true.
+
+It is useful when we do not know the number of iterations in advance.
+
+
+**Example:**
+
+```java
+int i = 1;
+
+while (i <= 5) {
+    System.out.println(i);
+    i++;
+}
+```
+
+### 4. Do-While Loop
+
+The `do-while` loop executes the code block first and checks the condition afterward.
+
+Therefore, the loop executes at least once, even if the condition is false initially.
+
+It is also known as an exit-controlled loop.
+
+
+**Example:**
+
+```java
+int i = 1;
+
+do {
+    System.out.println(i);
+    i++;
+} while (i <= 5);
+```
+
+---
+
+##  3. Jump Statements
+
+Jump statements are used to transfer the control of execution from one part of the program to another.
+
+
+### 1. Break Statement
+
+The `break` statement terminates the current loop or switch statement and transfers control to the statement following it.
+
+**Example:**
+
+```java
+for (int i = 1; i <= 5; i++) {
+    if (i == 3) {
+        break;
+    }
+    System.out.println(i);
+}
+```
+
+When the loop starts, it checks the condition and executes the statements one by one. When i becomes 3, the if condition becomes true, and the break statement immediately terminates the loop. The remaining iterations are not executed.
+
+
+### 2. Continue Statement
+
+The `continue` statement skips the remaining statements in the current iteration and moves to the next iteration of the loop.
+
+**Example:**
+
+```java
+for (int i = 1; i <= 5; i++) {
+    if (i == 3) {
+        continue;
+    }
+    System.out.println(i);
+}
+```
+
+When the loop starts, it executes the statements one by one. When i becomes 3, the if condition becomes true, and the continue statement skips the remaining statements of that iteration. The loop then moves to the next iteration and continues normally.
+
+### 3. Return Statement
+
+The `return` statement terminates the execution of a method and optionally returns a value to the calling method.
+
+**Example:**
+
+```java
+int add(int a, int b) {
+    return a + b;
+}
+```
+
+The add() method takes two integer values, a and b, as parameters. The return statement adds these two values and sends the result back to the calling method. After returning the value, the execution of the add() method terminates.
+
+
+
+
+
+
